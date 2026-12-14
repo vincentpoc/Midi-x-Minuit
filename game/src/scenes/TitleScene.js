@@ -192,8 +192,8 @@ RM.TitleScene = class extends Phaser.Scene
 
       if (green)
       {
-        // raté au chapitre 1 : Chat-boîte flotte (look.failed = 'green' : l'ancien nom de cet effet)
-        spr.setY(y - 250);
+        // raté au chapitre 1 : Chat-boîte reste vert et flotte (look.failed = 'green')
+        spr.setTint(RM.FAIL_GREEN).setY(y - 250);
 
         this.tweens.add({
           targets: spr,
@@ -249,6 +249,12 @@ RM.TitleScene = class extends Phaser.Scene
     else if (last && !last.success)
     {
       this.midi.setY(G - 230); // chapitre 1 : Midi vole encore
+
+      // … et il est encore vert (seulement au chapitre 1 : look.failed = 'green')
+      if (failed === 'green')
+      {
+        this.midi.setTint(RM.FAIL_GREEN);
+      }
 
       this.floatTw = [
         this.tweens.add({

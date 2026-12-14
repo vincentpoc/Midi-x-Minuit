@@ -4,17 +4,14 @@
   "look": { "sprite": "groschat", "scale": 4.2, "footY": 1, "game": "rough", "midiDrinks": false, "mini": "shake", "healed": "groschat", "failed": "groschat",
     "states": { "failed": {"key": "groschat", "sceneScale": 1.35, "float": true}, "mid": {"key": "groschat"}, "healed": {"key": "groschat", "sceneScale": 0.7} } },
   "arrive": [
-    { "who": "client", "text": "Bonsoir. J'ai un peu mal au ventre." },
-    { "who": "minuit", "text": "Bonsoir ! Tu es… très rond. Et tu brilles un peu, non ?" },
-    { "who": "client", "text": "J'ai mangé un gros fromage. Tout rond, tout blanc. Il était accroché dans le ciel." },
-    { "who": "minuit", "text": "Dans le… [bd]TU AS MANGÉ LA LUNE ?![/bd]", "emotes": {"midi": "😮"} },
+    { "who": "client", "text": "Bonsoir. J'ai mal au ventre. J'ai mangé un gros fromage accroché dans le ciel." },
+    { "who": "minuit", "text": "[bd]TU AS MANGÉ LA LUNE ?![/bd]", "emotes": {"midi": "😮"} },
     { "who": "client", "text": "Ah. C'est pour ça qu'elle goûtait le caillou." },
-    { "who": "minuit", "text": "Sans la Lune, ma magie va s'éteindre… Il faut la récupérer, vite !" }
+    { "who": "minuit", "text": "Sans la Lune, ma magie va s'éteindre ! Vite !" }
   ],
   "ausculte": {
     "intro": [
-      { "who": "minuit", "text": "Voyons ce ventre." },
-      { "who": "minuit", "text": "Il va falloir…" }
+      { "who": "minuit", "text": "Voyons ce ventre. Il va falloir…" }
     ],
     "start": { "who": "midi", "text": "[bd]LE FAIRE ROTER ![/bd]" },
     "hints": ["Chatouille son ventre de gauche à droite !", "Secoue-le de haut en bas !", "Tape sur son ventre !"],
@@ -24,49 +21,46 @@
     "tap": { "who": "midi", "text": "Et on tape ! Toc toc, la Lune ?" },
     "faster": { "who": "midi", "text": "[bd]PLUS VITE ![/bd]" },
     "stop": [
-      { "who": "minuit", "text": "Arrête, Midi ! Elle est bien là : je l'ai vue briller." },
+      { "who": "minuit", "text": "Arrête, Midi ! Je l'ai vue briller." },
       { "who": "client", "text": "Burp. Pardon. Ça, c'était juste une étoile." }
     ],
     "done": [
       { "who": "minuit", "text": "C'est une lunite aiguë. Il te faut une {potion} !" },
-      { "who": "client", "text": "Il y a du fromage dedans ?" },
-      { "who": "midi", "text": "Il me plaît, ce client." }
+      { "who": "client", "text": "Il y a du fromage dedans ?" }
     ]
   },
   "gag": [
-    { "who": "minuit", "text": "Oh non… Mon chapeau ne tient plus. Mes étincelles s'éteignent…", "emotes": {"midi": "😟"} },
-    { "who": "midi", "text": "Il fait sombre, ici. Gros-chat, viens par là. Voilà : une veilleuse !" },
+    { "who": "minuit", "text": "Oh non… Mes étincelles s'éteignent…", "emotes": {"midi": "😟"} },
+    { "who": "midi", "text": "Gros-chat, viens par là. Voilà : une veilleuse !" },
     { "who": "client", "text": "Je sers à quelque chose. C'est agréable." }
   ],
   "tendresse": [
-    { "who": "minuit", "text": "Et si ça ne marche pas ? Sans la Lune, je ne suis plus une sorcière…" },
+    { "who": "minuit", "text": "Et si ça ne marche pas ? Sans la Lune, je ne suis plus sorcière…" },
     { "who": "midi", "text": "Hé. Même sans magie, tu es la plus forte.", "emotes": {"minuit": "🥹"} },
     { "who": "midi", "text": "… Répète ça à quelqu'un et je mange ton chapeau." }
   ],
   "success": [
-    { "who": "client", "text": "Oh. Ça gargouille. Ça monte… Ça monte…" },
-    { "who": "minuit", "text": "La Lune remonte ! Mais elle est coincée dans sa gorge !", "emotes": {"midi": "😱"} },
+    { "who": "client", "text": "Oh. Ça gargouille. Ça monte…" },
+    { "who": "minuit", "text": "La Lune est coincée dans sa gorge !", "emotes": {"midi": "😱"} },
     { "who": "midi", "text": "Je le savais ! [bd]IL FAUT LE FAIRE ROTER ![/bd]" }
   ],
   "finalGame": {
     "intro": [
-      { "who": "minuit", "text": "Cette fois, tu as raison, Midi. Secoue-le, vite, avant le lever du jour !" }
+      { "who": "minuit", "text": "Pour une fois, Midi a raison. Secoue-le, vite !" }
     ],
     "win": [
       { "who": "client", "text": "[bd]BUUUUURP ![/bd]" },
-      { "who": "minuit", "text": "La Lune ! Elle remonte dans le ciel ! Ma magie revient !" },
-      { "who": "midi", "text": "Tous les clients sont sortis la regarder. Même Chat-boîte. Dans sa boîte." },
-      { "who": "client", "text": "Je me sens léger. La prochaine fois, je mangerai un vrai fromage." }
+      { "who": "minuit", "text": "La Lune remonte dans le ciel ! Ma magie revient !" },
+      { "who": "midi", "text": "Même Chat-boîte est sorti la regarder. Dans sa boîte." }
     ],
     "lose": [
       { "who": "client", "text": "Burp. Oh. Il est sorti autre chose." },
-      { "who": "minuit", "text": "C'est… le cookie de Midi ? Dans le ciel ? À la place de la Lune ?" },
+      { "who": "minuit", "text": "Le cookie de Midi ? Dans le ciel, à la place de la Lune ?" },
       { "who": "midi", "text": "[bd]MON COOKIE ![/bd] … Il est beau, quand même, tout là-haut." }
     ]
   },
   "fail": [
-    { "who": "minuit", "text": "Oh non… Il gonfle ! Il gonfle comme un ballon !" },
-    { "who": "client", "text": "Je vole. C'est joli, d'ici. Vous êtes tout petits." },
+    { "who": "minuit", "text": "Oh non… Il gonfle comme un ballon !" },
     { "who": "midi", "text": "Attache-lui une ficelle ! Je veux un ballon-chat !" }
   ]
 }

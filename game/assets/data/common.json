@@ -10,35 +10,31 @@
   "characters": { "minuit": {"name": "Minuit"}, "midi": {"name": "Midi"}, "both": {"name": "Minuit et Midi"} },
   "titleIntro": [
     { "who": "both", "text": "Nous sommes Minuit et Midi, les chats qui multiplient la magie !" },
-    { "who": "minuit", "text": "Je suis Minuit." },
-    { "who": "midi", "text": "Et moi, c'est Midi." },
-    { "who": "minuit", "text": "Lui, c'est le jour." },
+    { "who": "minuit", "text": "Moi, je suis Minuit. Lui, c'est le jour." },
     { "who": "midi", "text": "Et elle, c'est du pain frit !" },
-    { "who": "minuit", "text": "Midi ! On avait dit que tu devais dire : et elle, c'est la nuit !" },
-    { "who": "midi", "text": "À midi, j'ai toujours faim." },
-    { "who": "minuit", "text": "Ah, un client arrive !" }
+    { "who": "minuit", "text": "Midi ! Tu devais dire : la nuit !" },
+    { "who": "midi", "text": "À midi, j'ai toujours faim. Oh, un client !" }
   ],
   "steps": {
     "intro": {
       "start": [
-        { "who": "minuit", "text": "Avant de soigner {client}, regarde : tu connais déjà une partie des calculs !" }
+        { "who": "minuit", "text": "Regarde : tu connais déjà une partie des calculs !" }
       ],
       "known": "Tu les connais déjà ! Ce sont des calculs que tu as vus dans l'autre sens.",
       "knownTitle": "Tu les connais déjà !",
       "end": [
-        { "who": "minuit", "text": "Parfait, on peut commencer !" }
+        { "who": "minuit", "text": "On commence !" }
       ]
     },
     "recette": {
       "intro": [
-        { "who": "minuit", "text": "Voici l'ordonnance. Midi, tu vas chercher les ingrédients. Mais d'abord, on calcule les quantités !" },
+        { "who": "minuit", "text": "Voici l'ordonnance. D'abord, on calcule les quantités !" },
         { "who": "midi", "text": "Calculer ? C'est mon point fort. Enfin… presque." }
       ],
       "line": "Combien de {ingredient} ? {calc}",
       "outro": [
-        { "who": "minuit", "text": "La liste est prête. Midi, file au marché ! Et pas de bêtises !" },
-        { "who": "midi", "text": "Moi ? Des bêtises ? Jamais !" },
-        { "who": "minuit", "text": "Pendant ce temps, je prépare le bouillon de la potion." }
+        { "who": "minuit", "text": "Midi, file au marché ! Et pas de bêtises !" },
+        { "who": "midi", "text": "Moi ? Des bêtises ? Jamais !" }
       ],
       "missing": [
         { "who": "minuit", "text": "Oh non ! Il ne reste presque plus d'ingrédients dans la boutique !" }
@@ -46,44 +42,42 @@
     },
     "bouillon": {
       "intro": [
-        { "who": "minuit", "text": "Le bouillon doit faire exactement {n} ml. Tu as des fioles de {a}, {b} et {c} ml : verse-les dans le chaudron !" }
+        { "who": "minuit", "text": "Le bouillon doit faire {n} ml. Verse les fioles de {a}, {b} et {c} ml !" }
       ],
       "twist": [
         { "who": "client", "text": "Ça sent… le chou-fleur ?" },
         { "who": "minuit", "text": "C'est NORMAL. Continue !" }
       ],
       "outro": [
-        { "who": "minuit", "text": "Parfait. Le bouillon frémit… Ah ! Voilà Midi qui revient." },
-        { "who": "midi", "text": "Livraison ! J'ai tout rapporté. Et peut-être un petit truc en plus…" }
+        { "who": "midi", "text": "Livraison ! Et peut-être un petit truc en plus…" }
       ],
       "again": [
         { "who": "minuit", "text": "Encore un bouillon : il faut {n} ml cette fois." }
       ],
       "series": [
-        { "who": "minuit", "text": "Nouvelles fioles : {a}, {b} et {c} ml ! Le bouillon doit faire {n} ml." }
+        { "who": "minuit", "text": "Nouvelles fioles : {a}, {b} et {c} ml. Il faut {n} ml !" }
       ]
     },
     "review": {
       "start": [
-        { "who": "minuit", "text": "Avant de continuer, regarde bien les calculs à retenir." }
+        { "who": "minuit", "text": "Regarde bien les calculs à retenir." }
       ],
       "title": "À retenir"
     },
     "sacs": {
       "intro": [
-        { "who": "minuit", "text": "Range les {ingredient} sur l'étagère, en rangées toutes pareilles. Il y en a {n}." }
+        { "who": "minuit", "text": "Range les {n} {ingredient} en rangées toutes pareilles !" }
       ],
       "midiEats": "Mon goûter ! Je le garde pour plus tard.",
       "midiEatsMinuit": "Midi ! Tu as caché ton goûter dans mes sacs ?!",
       "outro": [
-        { "who": "midi", "text": "Il fallait bien que je mange quelque chose pendant les courses…" },
-        { "who": "minuit", "text": "Grrr. On passe au mélange. Attention, il en a caché d'autres !" }
+        { "who": "midi", "text": "Il fallait bien que je mange pendant les courses…" },
+        { "who": "minuit", "text": "Grrr. Attention, il en a caché d'autres !" }
       ]
     },
     "melange": {
       "intro": [
-        { "who": "minuit", "text": "Les ingrédients remontent dans les bulles. Touche la bulle avec le bon nombre !" },
-        { "who": "minuit", "text": "Et ne t'occupe pas des goûters de Midi : ce ne sont pas des ingrédients !" }
+        { "who": "minuit", "text": "Touche la bulle avec le bon nombre ! Pas les goûters de Midi !" }
       ],
       "midiChase": "Mon goûter !",
       "midiBubble": "Hé ! Sortez-moi de là !",
@@ -92,7 +86,7 @@
       "bombTouched": "Ce n'est qu'un goûter de Midi ! Cherche le bon nombre.",
       "midiTouched": "Hé ! Arrête de me chatouiller, cherche le bon nombre !",
       "outro": [
-        { "who": "minuit", "text": "Le mélange est fini ! La potion est presque prête." },
+        { "who": "minuit", "text": "Le mélange est prêt !" },
         { "who": "midi", "text": "Je peux goûter ?" },
         { "who": "minuit", "text": "NON." }
       ],
@@ -100,13 +94,13 @@
     },
     "coffrets": {
       "intro": [
-        { "who": "minuit", "text": "Range les {n} {ingredient} que Midi a rapportés dans des coffrets de {t}." }
+        { "who": "minuit", "text": "Range les {n} {ingredient} dans des coffrets de {t} !" }
       ],
       "twist": [
-        { "who": "midi", "text": "Je compte avec toi ! Un, deux, trois… euh, c'était quoi après ?" }
+        { "who": "midi", "text": "Je compte avec toi ! Un, deux, trois… euh, après ?" }
       ],
       "outro": [
-        { "who": "minuit", "text": "Tout est emballé. On passe au mélange !" }
+        { "who": "minuit", "text": "Tout est emballé !" }
       ]
     },
     "potion": {
@@ -121,12 +115,11 @@
     },
     "boites": {
       "intro": [
-        { "who": "minuit", "text": "Pour soigner {client}, il faut ranger les ingrédients dans des boîtes." },
-        { "who": "minuit", "text": "Il va falloir ranger tous ces ingrédients, aide-moi à trouver le bon nombre de boîtes !" }
+        { "who": "minuit", "text": "Aide-moi à trouver le bon nombre de boîtes !" }
       ],
       "ask": "Range les {n} {ingredient} dans des boîtes de {t} : combien de boîtes ?",
       "outro": [
-        { "who": "minuit", "text": "Tout est bien rangé ! On passe au mélange." }
+        { "who": "minuit", "text": "Tout est rangé !" }
       ]
     }
   },

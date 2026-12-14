@@ -76,6 +76,9 @@ RM.BOMB_CHANCE = 0.7;
 
 // Bouillon juste / faux (et fumées des bulles) : le code couleur des corrections
 RM.CORR_GREEN = 0x2fc24a;
+
+// Potion ratée au chapitre 1 : Chat-boîte et Midi deviennent verts et s'envolent
+RM.FAIL_GREEN = 0x7dff6a;
 RM.CORR_RED = 0xd23a2a;
 RM.SMOKE_RED = 0x6e1414; // rouge sombre
 

@@ -113,12 +113,13 @@ RM.CHAPTERS[0] = {
     }
   },
 
-  // Potion ratée : Chat-boîte flotte
+  // Potion ratée : Chat-boîte devient vert et flotte
   clientFloats(s)
   {
     const c = s.clientSprite;
 
-    c.setDepth(6);
+    RM.sparkle(s, c.x, c.y - 100, RM.FAIL_GREEN, 22);
+    c.setTint(RM.FAIL_GREEN).setDepth(6);
     s.tweens.add({ targets: c, y: 330, duration: 1400, ease: 'Sine.easeOut' });
 
     s.tweens.add({
@@ -130,12 +131,13 @@ RM.CHAPTERS[0] = {
     });
   },
 
-  // Potion ratée : Midi s'envole lui aussi
+  // Potion ratée : Midi devient vert et s'envole lui aussi
   midiFlies(s)
   {
     const m = s.midi;
 
-    m.setDepth(6);
+    RM.sparkle(s, m.x, m.y - 100, RM.FAIL_GREEN, 22);
+    m.setTint(RM.FAIL_GREEN).setDepth(6);
 
     s.tweens.add({
       targets: m,

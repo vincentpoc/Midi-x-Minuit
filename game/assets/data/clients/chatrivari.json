@@ -5,15 +5,13 @@
     "states": { "failed": {"key": "chatrivari_failed"}, "mid": {"key": "chatrivari", "sceneScale": 0.6}, "healed": {"key": "chatrivari"} } },
   "arrive": [
     { "who": "client", "text": "[bd]SALUT ! C'EST MOI, CHAT-RIVARI ![/bd]", "emotes": {"minuit": "😖", "midi": "🤩"} },
-    { "who": "minuit", "text": "Bonjour ! Pas besoin de crier, on est juste là." },
+    { "who": "minuit", "text": "Pas besoin de crier, on est juste là." },
     { "who": "client", "text": "[bd]QUOI ? UN BISCUIT ? NON MERCI ![/bd]" },
-    { "who": "client", "text": "[bd]JE CHANTE DANS UN GROUPE DE CHATS PUNK ! TROP DE CONCERTS ! J'ENTENDS PLUS RIEN ![/bd]" },
-    { "who": "midi", "text": "C'est une rock star ! Minuit, il me faut un autographe !" }
+    { "who": "client", "text": "[bd]TROP DE CONCERTS PUNK ! J'ENTENDS PLUS RIEN ![/bd]" }
   ],
   "ausculte": {
     "intro": [
-      { "who": "minuit", "text": "Je regarde dans ton oreille… Oh là là. C'est plein de choses, là-dedans." },
-      { "who": "minuit", "text": "Il va falloir…" }
+      { "who": "minuit", "text": "Oh là là, ton oreille est pleine ! Il va falloir…" }
     ],
     "start": { "who": "midi", "text": "[bd]LUI METTRE UN CASQUE ![/bd]" },
     "hint": "Tire l'objet coincé dans son oreille, et lâche !",
@@ -25,18 +23,17 @@
       { "who": "client", "text": "[bd]J'ENTENDS TOUJOURS RIEN ![/bd]" }
     ],
     "done": [
-      { "who": "minuit", "text": "Hmm… C'est une rockstarite aiguë. Il te faut une {potion} !" },
+      { "who": "minuit", "text": "C'est une rockstarite aiguë. Il te faut une {potion} !" },
       { "who": "client", "text": "[bd]UNE POTION DE QUOI ?[/bd]" },
       { "who": "midi", "text": "[bd]DE SILENCE ![/bd]" }
     ]
   },
   "gag": [
     { "who": "client", "text": "[bd]TIENS ! UN AUTOGRAPHE SUR TES INGRÉDIENTS ![/bd]" },
-    { "who": "minuit", "text": "Non ! Pas sur les… Trop tard.", "emotes": {"midi": "😂"} },
-    { "who": "midi", "text": "Dis, tu cherches un batteur ? Je tape très fort sur les casseroles." }
+    { "who": "minuit", "text": "Non ! Pas sur les… Trop tard.", "emotes": {"midi": "😂"} }
   ],
   "tendresse": [
-    { "who": "client", "text": "[bd]MA CHANSON PRÉFÉRÉE, JE L'AI ÉCRITE POUR MA PETITE SŒUR ![/bd]" },
+    { "who": "client", "text": "[bd]MA CHANSON PRÉFÉRÉE, C'EST POUR MA PETITE SŒUR ![/bd]" },
     { "who": "client", "text": "[bd]ELLE M'ÉNERVE ! MAIS C'EST MA PRÉFÉRÉE ![/bd]", "emotes": {"minuit": "🥹", "midi": "😳"} },
     { "who": "midi", "text": "… Quoi ? Pourquoi tu me regardes comme ça ?" }
   ],
@@ -47,20 +44,18 @@
   ],
   "finalGame": {
     "intro": [
-      { "who": "minuit", "text": "Sa voix s'échappe avec les objets ! Attrape-les et renvoie-les, 4 fois, vite !" }
+      { "who": "minuit", "text": "Sa voix s'échappe ! Attrape les objets et renvoie-les, 4 fois !" }
     ],
     "hint": "Attrape l'objet qui s'enfuit, tire et lâche : 4 fois !",
     "oups": ["Un !", "Deux !", "Trois !", "QUATRE !"],
     "back": ["par ici…", "vite…", "encore un…"],
     "win": [
-      { "who": "client", "text": "La la la… Ma voix ! Elle est revenue ! Et je m'entends chanter." },
-      { "who": "client", "text": "Je vais chanter la chanson de ma petite sœur. Tout doucement." },
+      { "who": "client", "text": "La la la… Ma voix est revenue ! Je chante pour ma petite sœur." },
       { "who": "midi", "text": "C'est beau… J'ai une poussière dans l'œil." }
     ],
     "lose": [
       { "who": "client", "text": "tant pis… je chuchoterai…" },
-      { "who": "midi", "text": "Son groupe cherche un nouveau chanteur ? [bd]MOI ! MOI ! MOI ![/bd]" },
-      { "who": "minuit", "text": "Oh non." }
+      { "who": "midi", "text": "Son groupe cherche un chanteur ? [bd]MOI ! MOI ![/bd]" }
     ]
   },
   "fail": [

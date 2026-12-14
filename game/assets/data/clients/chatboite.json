@@ -3,9 +3,9 @@
   "sprite": "boxcat",
   "potion": "potion de décollage",
   "arrive": [
-    { "who": "client", "text": "Au secours ! Je suis coincé dans ma boîte depuis ce matin !" },
-    { "who": "midi", "text": "Ha ha ha ! On dirait un colis ! Je peux t'envoyer par la poste ?", "emotes": {"client": "😤"} },
-    { "who": "minuit", "text": "Midi ! … Ne bouge pas, {client}. Je vais t'ausculter." }
+    { "who": "client", "text": "Au secours ! Je suis coincé dans ma boîte !" },
+    { "who": "midi", "text": "Ha ha ! On dirait un colis ! Je t'envoie par la poste ?", "emotes": {"client": "😤"} },
+    { "who": "minuit", "text": "Midi ! … Ne bouge pas, je vais t'ausculter." }
   ],
   "ausculte": {
     "intro": [
@@ -15,31 +15,31 @@
     "tickle": { "who": "client", "text": "Ça chatouille !" },
     "aaah": { "who": "client", "text": "Aaah, aaah, aaah !" },
     "upDown": { "who": "midi", "text": "Peut-être de haut en bas ?" },
-    "tap": { "who": "midi", "text": "Peut-être qu'en tapant dessus, ça va marcher ?" },
+    "tap": { "who": "midi", "text": "Et si on tape dessus ?" },
     "faster": { "who": "midi", "text": "[bd]PLUS VITE ![/bd]" },
     "stop": [
       { "who": "minuit", "text": "Arrête !" }
     ],
     "done": [
-      { "who": "minuit", "text": "Hmm… La boîte est collée avec de la bave de limace. Il te faut une {potion} !" },
-      { "who": "client", "text": "Une potion ? Elle a bon goût au moins ?" },
+      { "who": "minuit", "text": "La boîte est collée avec de la bave de limace. Il te faut une {potion} !" },
+      { "who": "client", "text": "Elle a bon goût, au moins ?" },
       { "who": "midi", "text": "Non. Jamais. Aucune." }
     ]
   },
   "success": [
-    { "who": "minuit", "text": "Bah, pourquoi tu ne sors pas de ta boîte ?" },
-    { "who": "client", "text": "Ah, je suis bien dans ma boîte. Finalement, je vais rester dedans." },
+    { "who": "minuit", "text": "Bah, pourquoi tu ne sors pas ?" },
+    { "who": "client", "text": "Je suis bien dans ma boîte. Finalement, je reste dedans." },
     { "who": "midi", "text": "ON VA LE SECOUER !" }
   ],
   "chracula": {
     "name": "Chracula",
     "out": [
       { "who": "client", "text": "Aaaah ! Enfin libre ! Appelez-moi Chracula !" },
-      { "who": "midi", "text": "Il était coincé là-dedans depuis le Moyen Âge ou quoi ?" }
+      { "who": "midi", "text": "Il était coincé depuis le Moyen Âge ou quoi ?" }
     ]
   },
   "fail": [
-    { "who": "client", "text": "Pourquoi je flotte ? C'est ça, ta potion de décollage ?!" },
+    { "who": "client", "text": "Pourquoi je flotte ?!" },
     { "who": "midi", "text": "Moi aussi, moi aussi !" }
   ],
   "failDrink": [

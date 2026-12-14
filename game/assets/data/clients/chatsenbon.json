@@ -5,15 +5,13 @@
     "states": { "failed": {"key": "chatsenbon_failed"}, "mid": {"key": "chatsenbon_mid"}, "healed": {"key": "chatsenbon"} } },
   "arrive": [
     { "who": "client", "text": "Bonjour. Excusez-moi pour l'odeur." },
-    { "who": "minuit", "text": "Quelle odeur ? Oh… Ça sent la pluie sur les livres. J'adore !" },
-    { "who": "midi", "text": "N'importe quoi. Ça sent le dessus d'un gâteau. Tout chaud.", "emotes": {"minuit": "🤔"} },
-    { "who": "client", "text": "C'est mon problème. Chacun sent son souvenir préféré. Ce matin, un escargot m'a dit que je sentais « mardi »." },
-    { "who": "client", "text": "Tout le monde me suit. Je voudrais juste sentir… moi." }
+    { "who": "minuit", "text": "Mmm… Ça sent la pluie sur les livres !" },
+    { "who": "midi", "text": "N'importe quoi. Ça sent le gâteau tout chaud.", "emotes": {"minuit": "🤔"} },
+    { "who": "client", "text": "Chacun sent son souvenir préféré. Je voudrais juste sentir… moi." }
   ],
   "ausculte": {
     "intro": [
-      { "who": "minuit", "text": "Ne bouge pas, je vais t'examiner." },
-      { "who": "midi", "text": "Je peux le lécher ? Juste pour voir si ça goûte le gâteau aussi.", "emotes": {"client": "😰", "minuit": "😒"} }
+      { "who": "midi", "text": "Je peux le lécher ? Juste pour goûter.", "emotes": {"client": "😰", "minuit": "😒"} }
     ],
     "start": { "who": "minuit", "text": "Midi, NON ! Vite, éloigne Chat-senbon de Midi !" },
     "hint": "Glisse Chat-senbon loin de Midi !",
@@ -26,48 +24,44 @@
     "go": { "who": "minuit", "text": "Attention, il accélère !" },
     "stop": [
       { "who": "minuit", "text": "Ça suffit, Midi ! Va t'asseoir." },
-      { "who": "midi", "text": "Il faudrait…" },
-      { "who": "midi", "text": "[bd]LE METTRE EN BOUTEILLE ![/bd]" }
+      { "who": "midi", "text": "Il faudrait… [bd]LE METTRE EN BOUTEILLE ![/bd]" }
     ],
     "done": [
-      { "who": "minuit", "text": "Hmm… C'est une parfumite aiguë. Il te faut une {potion} !" },
-      { "who": "client", "text": "Elle sentira quoi ?" },
-      { "who": "midi", "text": "Le gâteau, j'espère." }
+      { "who": "minuit", "text": "C'est une parfumite aiguë. Il te faut une {potion} !" },
+      { "who": "midi", "text": "Au goût gâteau, j'espère." }
     ]
   },
   "gag": [
     { "who": "midi", "text": "Minuit, il y a un escargot à la porte. Et un pigeon. Et une mouffette." },
-    { "who": "minuit", "text": "Ils le suivent tous ! Ferme la porte !", "emotes": {"client": "😔"} },
-    { "who": "client", "text": "Désolé. La mouffette dit que je sens « son anniversaire »." }
+    { "who": "minuit", "text": "Ils le suivent tous ! Ferme la porte !", "emotes": {"client": "😔"} }
   ],
   "tendresse": [
     { "who": "client", "text": "Vous savez… Je n'ai jamais senti ma propre odeur." },
-    { "who": "minuit", "text": "Tu sens le chat qui a fait du chemin pour venir. C'est une bonne odeur.", "emotes": {"client": "🥹"} }
+    { "who": "minuit", "text": "Tu sens le chat qui a fait un long chemin. C'est une bonne odeur.", "emotes": {"client": "🥹"} }
   ],
   "success": [
-    { "who": "client", "text": "Oh ! Je sens quelque chose ! Ça sent… ça sent…" },
-    { "who": "minuit", "text": "Attention ! Son parfum s'échappe d'un coup, et Midi a encore faim !" },
+    { "who": "client", "text": "Oh ! Je sens quelque chose !" },
+    { "who": "minuit", "text": "Son parfum s'échappe ! Et Midi a encore faim !" },
     { "who": "midi", "text": "Un TOUT petit coup de langue…" }
   ],
   "finalGame": {
     "intro": [
-      { "who": "minuit", "text": "S'il le lèche maintenant, le parfum va se mélanger à ses souvenirs ! Éloigne-le !" }
+      { "who": "minuit", "text": "Éloigne-le de Midi, sinon le parfum est gâché !" }
     ],
     "hint": "Glisse Chat-senbon loin de Midi !",
     "win": [
-      { "who": "client", "text": "Ça y est… Je sens quelque chose. Ça sent votre boutique." },
-      { "who": "client", "text": "Ça sent la maison." },
-      { "who": "midi", "text": "Et moi, je ne sens plus le gâteau. C'est triste. Mais c'est bien pour toi." }
+      { "who": "client", "text": "Ça y est… Ça sent votre boutique. Ça sent la maison." },
+      { "who": "midi", "text": "Je ne sens plus le gâteau. Mais c'est bien pour toi." }
     ],
     "lose": [
-      { "who": "minuit", "text": "Oh non. Maintenant, tout le monde sent… le souvenir le plus gênant de Midi." },
-      { "who": "client", "text": "Ça sent… un bain ? Avec un canard en plastique ?" },
+      { "who": "minuit", "text": "Oh non. Tout sent le souvenir le plus gênant de Midi." },
+      { "who": "client", "text": "Ça sent… un bain ? Avec un canard ?" },
       { "who": "midi", "text": "[bd]ON NE PARLE PAS DE MONSIEUR COIN-COIN ![/bd]" }
     ]
   },
   "fail": [
-    { "who": "minuit", "text": "Chat-senbon ? Tu es où ? Je ne te vois plus !" },
-    { "who": "client", "text": "Je suis là. Je crois. Il ne reste que mon odeur." },
+    { "who": "minuit", "text": "Chat-senbon ? Je ne te vois plus !" },
+    { "who": "client", "text": "Il ne reste que mon odeur." },
     { "who": "midi", "text": "Un gâteau invisible… Le pire cauchemar." }
   ]
 }

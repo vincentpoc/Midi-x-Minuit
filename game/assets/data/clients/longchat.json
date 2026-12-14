@@ -16,15 +16,13 @@
   "arrive": [
     { "who": "client", "text": "Bonjour. Je m'appelle Long-chat." },
     { "who": "midi", "text": "[bd]Loooooooooooooong-chat ?[/bd]", "emotes": {"client": "😑"} },
-    { "who": "client", "text": "Non. Juste Long-chat. Enfin… avant, j'étais juste un chat." },
-    { "who": "client", "text": "J'ai mangé la gomme à mâcher d'un troll. Depuis, je suis tout élastique.", "emotes": {"minuit": "😮", "midi": "🤩"} },
+    { "who": "client", "text": "J'ai mangé la gomme à mâcher d'un troll. Depuis, je suis élastique.", "emotes": {"minuit": "😮", "midi": "🤩"} },
     { "who": "minuit", "text": "Tu as MANGÉ de la gomme de troll ?" },
     { "who": "client", "text": "Elle était à la fraise." }
   ],
   "ausculte": {
     "intro": [
-      { "who": "minuit", "text": "Ne bouge pas, je vais t'examiner." },
-      { "who": "minuit", "text": "Il va falloir…" }
+      { "who": "minuit", "text": "Je vais t'examiner. Il va falloir…" }
     ],
     "start": { "who": "midi", "text": "[bd]LE TIRER PAR LA QUEUE ![/bd]" },
     "hint": "Touche Long-chat, tire… et lâche !",
@@ -32,18 +30,16 @@
     "oups": ["Oups.", "Re-oups.", "Oups… mais c'était génial !"],
     "back": ["Je reviens !", "Ça va, ça va… Je reviens."],
     "stop": [
-      { "who": "minuit", "text": "Ça suffit ! Midi, ce n'est pas un lance-pierre !" },
-      { "who": "midi", "text": "Non… c'est un lance-CHAT !", "emotes": {"minuit": "😒"} },
-      { "who": "client", "text": "Euh… Je crois que je suis encore plus long qu'avant." }
+      { "who": "minuit", "text": "Ça suffit ! Ce n'est pas un lance-pierre !" },
+      { "who": "midi", "text": "Non… c'est un lance-CHAT !", "emotes": {"minuit": "😒"} }
     ],
     "done": [
-      { "who": "minuit", "text": "Hmm… C'est une élastiquite de troll. Il te faut une {potion} !" },
-      { "who": "client", "text": "Ça goûte quoi ?" },
-      { "who": "midi", "text": "La gomme à mâcher, j'espère !" }
+      { "who": "minuit", "text": "C'est une élastiquite de troll. Il te faut une {potion} !" },
+      { "who": "midi", "text": "Au goût gomme à mâcher, j'espère !" }
     ]
   },
   "recetteOutro": [
-    { "who": "minuit", "text": "La liste est prête. Pour la potion, il faut aussi mesurer Long-chat." },
+    { "who": "minuit", "text": "Maintenant, il faut mesurer Long-chat." },
     { "who": "midi", "text": "Je tire ! Je tire !" },
     { "who": "minuit", "text": "Non. Toi, tu ne tires plus RIEN." }
   ],
@@ -56,38 +52,32 @@
     "hint": "Tire sa queue jusqu'à la bonne longueur, puis lâche !",
     "surprise": [
       { "who": "minuit", "text": "MA BOUTIQUE ! Les nombres de ma règle sont tombés !", "emotes": {"midi": "😂"} },
-      { "who": "midi", "text": "Dès qu'on le lâche, il repart ! [bd]TROP BIEN ![/bd]" },
       { "who": "minuit", "text": "Attention : maintenant, quand tu lâches, c'est ta réponse." }
     ],
     "series": [
-      { "who": "minuit", "text": "Les traits aussi sont tombés… Tant pis ! Maintenant, sa queue s'allonge de {t} cm en {t} cm." },
-      { "who": "client", "text": "Doucement, quand même…" }
+      { "who": "minuit", "text": "Les traits sont tombés aussi ! Sa queue s'allonge de {t} cm en {t} cm." }
     ],
     "outro": [
-      { "who": "client", "text": "Je me sens… élastique." },
-      { "who": "minuit", "text": "Les mesures sont prises… et ma boutique est sens dessus dessous." }
+      { "who": "minuit", "text": "Les mesures sont prises !" }
     ]
   },
   "minuteur": {
     "intro": [
-      { "who": "minuit", "text": "Maintenant, on fait cuire les ingrédients." },
-      { "who": "minuit", "text": "Sur mon minuteur, chaque chiffre vaut 5 secondes. Tourne l'aiguille sur le bon chiffre !" },
+      { "who": "minuit", "text": "On fait cuire ! Chaque chiffre du minuteur vaut 5 secondes. Tourne l'aiguille !" },
       { "who": "midi", "text": "Comme sur une vraie horloge !" }
     ],
-    "ask": "Il faut cuire les {ingredient} pendant {n} secondes. Sur quel chiffre je mets le minuteur ?",
+    "ask": "Cuire les {ingredient} {n} secondes : sur quel chiffre ?",
     "series": [
-      { "who": "minuit", "text": "Cette fois, les secondes ne sont plus écrites. Tu sais déjà les trouver !" }
+      { "who": "minuit", "text": "Les secondes ne sont plus écrites. Tu sais les trouver !" }
     ],
     "outro": [
-      { "who": "minuit", "text": "Tout est cuit à point !" },
+      { "who": "minuit", "text": "Tout est cuit !" },
       { "who": "client", "text": "Ça sent… le chewing-gum." }
     ]
   },
   "chasse": {
     "intro": [
-      { "who": "midi", "text": "Pendant que ça cuit… mes goûters sont en haut de l'armoire !" },
-      { "who": "minuit", "text": "Midi, on n'a pas le temps." },
-      { "who": "midi", "text": "Long-chat va m'aider ! Viens, Long-chat !" },
+      { "who": "midi", "text": "Mes goûters sont en haut de l'armoire ! Long-chat va m'aider !" },
       { "who": "client", "text": "Quoi ? Non, non, non…", "emotes": {"midi": "😁"} }
     ],
     "ask": "Prends la boîte de",
@@ -99,26 +89,22 @@
     "boxcat": "Une boîte ! Je peux rester dedans ?",
     "boxcatEnd": "Oh, une boîte vide ! Je la garde !",
     "outro": [
-      { "who": "minuit", "text": "Midi ! Tu as utilisé notre client comme lance-pierre !" },
-      { "who": "midi", "text": "Comme lance-CHAT." },
+      { "who": "minuit", "text": "Midi ! Notre client n'est pas un lance-chat !" },
       { "who": "client", "text": "J'ai le tournis…" }
     ]
   },
   "success": [
-    { "who": "client", "text": "Oh ! Je ne suis plus élastique ! Je suis… [bd]POUÊT ![/bd]" },
-    { "who": "minuit", "text": "Oh non. La potion n'est pas tout à fait parfaite… Il s'est replié en accordéon !", "emotes": {"midi": "🤩"} },
-    { "who": "midi", "text": "C'est Chat-cordéon ! On monte un groupe ?" },
-    { "who": "minuit", "text": "Il faut l'étirer pour lui redonner sa forme !" },
-    { "who": "client", "text": "M'étirer ? ENCORE ? Ah non !" },
-    { "who": "midi", "text": "[bd]IL S'ENFUIT ![/bd]" }
+    { "who": "client", "text": "Je ne suis plus élastique ! Je suis… [bd]POUÊT ![/bd]" },
+    { "who": "minuit", "text": "Oh non, il s'est replié en accordéon ! Il faut l'étirer !", "emotes": {"midi": "🤩"} },
+    { "who": "midi", "text": "C'est Chat-cordéon ! … [bd]IL S'ENFUIT ![/bd]" }
   ],
   "failMelt": [
     { "who": "minuit", "text": "Oh non… Il a fondu !", "emotes": {"midi": "😱"} },
-    { "who": "midi", "text": "Une flaque de chat… On peut le boire avec une paille ?" }
+    { "who": "midi", "text": "Une flaque de chat… On le boit avec une paille ?" }
   ],
   "fail": [
     { "who": "client", "text": "Glou glou… Je me sens tout mou." },
-    { "who": "minuit", "text": "Je suis désolée… On va te garder dans un seau, en attendant." }
+    { "who": "minuit", "text": "Désolée… On va te garder dans un seau." }
   ],
   "finalGame": {
     "intro": [
@@ -128,14 +114,12 @@
     "oups": ["Un !", "Deux !", "Trois !", "Quatre !", "CINQ !"],
     "back": ["Hi hi ! Attrape-moi !", "Trop lent !", "Pouêt pouêt !", "Raté !"],
     "win": [
-      { "who": "client", "text": "Ouf… Je suis de nouveau moi. Et plus du tout élastique." },
-      { "who": "midi", "text": "Dommage. C'était le meilleur lance-chat du monde.", "emotes": {"minuit": "😒"} },
-      { "who": "client", "text": "On pourra quand même rejouer, de temps en temps." }
+      { "who": "client", "text": "Ouf… Je suis de nouveau moi." },
+      { "who": "midi", "text": "Dommage. C'était le meilleur lance-chat du monde.", "emotes": {"minuit": "😒"} }
     ],
     "lose": [
       { "who": "minuit", "text": "Trop tard… Il va rester en accordéon." },
-      { "who": "client", "text": "Bah… J'aime bien la musique, finalement." },
-      { "who": "midi", "text": "Alors on monte VRAIMENT un groupe !" }
+      { "who": "midi", "text": "Super ! On monte un groupe !" }
     ]
   }
 }

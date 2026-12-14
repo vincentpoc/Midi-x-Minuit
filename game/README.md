@@ -30,6 +30,8 @@ La progression est sauvegardée dans le navigateur (`localStorage`). Pour la rem
 
 Pour tester le chaudron sans résultats ni total (il faut calculer de tête), ajoute `?mode=3`. On peut combiner : `?reset=1&mode=3`.
 
+Mode debug (`RM.DEBUG`, dans `data.js`) : le menu **Chapitres** montre les raccourcis vers chaque étape (Intro, Ausculter, Recette…). Il s'active tout seul sur `localhost` et reste caché dans la version publique. `?debug=1` le force, `?debug=0` le coupe (pour voir le menu comme le joueur).
+
 ## Tester automatiquement
 
 Depuis le dossier `Midi-x-Minuit` : `python tools/test.py` vérifie que le jeu démarre sans erreur et enregistre une capture dans `tests_out/`. Ajoute `--voir` pour regarder le navigateur. Il faut Playwright, à installer une seule fois (et à refaire après une mise à jour de Python) :

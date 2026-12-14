@@ -26,6 +26,21 @@ RM.FONT_NB = "'LilitaOne', 'SundayFlower', sans-serif";
 // Les emojis des bulles d'émotion (dessinés par le téléphone)
 RM.FONT_EMOJI = "'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', sans-serif";
 
+// Mode debug : montre les raccourcis vers chaque étape dans « Choisis un chapitre ».
+//  Actif tout seul sur le PC (localhost), caché dans la version publique.
+//  ?debug=1 l'active partout, ?debug=0 le coupe (pour voir le jeu comme le joueur).
+RM.DEBUG = (() =>
+{
+  const m = /[?&]debug=([01])/.exec(location.search);
+
+  if (m)
+  {
+    return m[1] === '1';
+  }
+
+  return ['localhost', '127.0.0.1'].includes(location.hostname);
+})();
+
 // Toutes les tables du jeu (une potion et un onglet du Grimoire pour chacune).
 RM.TABLES = [2, 3, 4, 5, 6, 7, 8, 9, 10];
 

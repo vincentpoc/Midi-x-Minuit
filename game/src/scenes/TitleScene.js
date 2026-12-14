@@ -521,11 +521,12 @@ RM.TitleScene = class extends Phaser.Scene
   }
 
   // choix d'un chapitre à rejouer seul, ou d'une activité précise (raccourcis)
-  // 3 chapitres par page (page = 0, 1, 2) ; les flèches changent de page
+  // 3 chapitres par page en mode debug (avec les raccourcis), 6 sinon ; les flèches changent de page
   chapterMenu(page = 0)
   {
     const W = RM.W;
-    const PER = 3,
+    const PER = RM.DEBUG ? 3 : 6,
+      GAP = RM.DEBUG ? 290 : 140,
       pages = Math.ceil(RM.GROUPS.length / PER);
     const c = this.add.container(0, 0).setDepth(20);
 
@@ -579,7 +580,7 @@ RM.TitleScene = class extends Phaser.Scene
         return;
       }
 
-      const y = 250 + (i % PER) * 290;
+      const y = 250 + (i % PER) * GAP;
 
       c.add(
         RM.button(
@@ -599,6 +600,12 @@ RM.TitleScene = class extends Phaser.Scene
       );
 
       c.add(RM.moon(this, W / 2 + 230, y, 30, RM.Progress.moonOf(g.tables)));
+
+      // les raccourcis vers chaque étape : seulement en mode debug
+      if (!RM.DEBUG)
+      {
+        return;
+      }
 
       steps.forEach(([label, key], j) =>
       {

@@ -1,4 +1,4 @@
-# Midi × Minuit — mode histoire (v0.9 : chapitres 1 à 3)
+# Midi × Minuit — mode histoire (v0.9 : chapitres 1 à 3, chapitres 4 à 7 en rough)
 
 Jeu Phaser 3 (HTML/JS, sans compilation), en portrait, pour réviser les tables de × et ÷.
 
@@ -69,6 +69,7 @@ src/chapters/           ⭐ un fichier par chapitre et client : son déroulement
   chapitre1_chatboite.js   la secousse ; potion ratée = tout le monde s'envole
   chapitre2_cacahuete.js   la poursuite, le jeu du cookie ; potion ratée = beurre de cacahuète
   chapitre3_longchat.js    Loooooong-chat : lance-chat, étirer, minuteur, chasse aux goûters ; potion ratée = Chat-cordéon
+  chapitres_rough.js       chapitres 4 à 7 en version rough : dialogues et 4 fins, activités réutilisées
 src/story/
   steps.js              étapes communes : recette, bouillon, rappel, rangement, bulles
   endings.js            fins communes : potion, explosion, sauvegarde, écran de fin

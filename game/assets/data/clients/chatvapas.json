@@ -1,0 +1,69 @@
+{
+  "name": "Chat-va-pas",
+  "potion": "potion arc-en-ciel",
+  "look": { "sprite": "chatvapas", "scale": 3, "footY": 1, "game": "rough", "midiDrinks": false, "mini": "shake", "healed": "chatvapas_healed", "failed": "chatvapas_failed",
+    "states": { "failed": {"key": "chatvapas_failed"}, "mid": {"key": "chatvapas_mid"}, "healed": {"key": "chatvapas_healed"} } },
+  "arrive": [
+    { "who": "client", "text": "Bonjour. Enfin… si on veut." },
+    { "who": "minuit", "text": "Oh ! Tu es tout gris. Ça ne va pas ?" },
+    { "who": "client", "text": "Ça va pas. Je vois tout en gris. Toi, tu es grise. Lui, il est gris. Ma soupe est grise." },
+    { "who": "midi", "text": "Moi, gris ? N'importe quoi ! Je suis orange, blanc et… [bd]HÉ ![/bd] Ma patte !", "emotes": {"minuit": "😮"} },
+    { "who": "client", "text": "Ah oui. C'est contagieux. Désolé. Enfin… gris-désolé." }
+  ],
+  "ausculte": {
+    "intro": [
+      { "who": "minuit", "text": "Ne bouge pas, je vais t'examiner." },
+      { "who": "minuit", "text": "Il va falloir…" }
+    ],
+    "start": { "who": "midi", "text": "[bd]LE COLORIER AU FEUTRE ![/bd]" },
+    "hints": ["Frotte ses joues de gauche à droite !", "Remonte son sourire de haut en bas !", "Tape sur son nez !"],
+    "tickle": { "who": "client", "text": "Ça chatouille… en gris." },
+    "aaah": { "who": "midi", "text": "Il a presque souri !" },
+    "upDown": { "who": "midi", "text": "Maintenant, on remonte le sourire !" },
+    "tap": { "who": "midi", "text": "Et le nez ! Pouêt pouêt !" },
+    "faster": { "who": "midi", "text": "[bd]PLUS VITE ![/bd]" },
+    "stop": [
+      { "who": "minuit", "text": "Midi ! On ne secoue pas les clients !" },
+      { "who": "client", "text": "J'ai souri une seconde. Et puis c'est retombé. Ça ne tient pas." }
+    ],
+    "done": [
+      { "who": "minuit", "text": "Hmm… C'est une grisaille aiguë. Il te faut une {potion} !" },
+      { "who": "client", "text": "Elle sera grise, ta potion." },
+      { "who": "midi", "text": "Il est drôle, lui. Enfin… gris-drôle." }
+    ]
+  },
+  "gag": [
+    { "who": "midi", "text": "Minuit… Je me sens… [bd]BEIGE.[/bd]", "emotes": {"minuit": "😟"} },
+    { "who": "midi", "text": "Et mon goûter est gris. Il n'a plus de goût ! C'est une CATASTROPHE." },
+    { "who": "client", "text": "Bienvenue dans mon monde." }
+  ],
+  "tendresse": [
+    { "who": "client", "text": "Dis… C'est quoi, ta couleur préférée ?" },
+    { "who": "client", "text": "… Oh. Je crois que je la vois un tout petit peu. Juste là. Merci." }
+  ],
+  "success": [
+    { "who": "client", "text": "Oh ! Du rouge ! Du bleu ! Du jaune ! Du… euh…" },
+    { "who": "minuit", "text": "Oups. La potion est un peu trop forte. Il est… arc-en-ciel.", "emotes": {"midi": "🤩"} },
+    { "who": "midi", "text": "Il est plus beau que moi. C'est injuste." },
+    { "who": "client", "text": "C'est gênant. On me voit de très loin." }
+  ],
+  "finalGame": {
+    "intro": [
+      { "who": "minuit", "text": "Il faut secouer les couleurs en trop ! Vite, avant qu'elles sèchent !" }
+    ],
+    "win": [
+      { "who": "client", "text": "Voilà. Je suis bleu-gris. C'est MA couleur. Et je vois les vôtres." },
+      { "who": "midi", "text": "Je suis redevenu orange ! Et mon goûter a du goût !" },
+      { "who": "client", "text": "Merci. Aujourd'hui… ça va." }
+    ],
+    "lose": [
+      { "who": "minuit", "text": "Trop tard… Les couleurs ont séché." },
+      { "who": "client", "text": "Bon. Je reste arc-en-ciel. Au moins, ce n'est pas gris." }
+    ]
+  },
+  "fail": [
+    { "who": "minuit", "text": "Oh non… Il n'a plus de couleurs du tout ! C'est un dessin à colorier !" },
+    { "who": "midi", "text": "Je l'avais dit ! [bd]LE COLORIER AU FEUTRE ![/bd]" },
+    { "who": "client", "text": "Ne dépasse pas, s'il te plaît." }
+  ]
+}

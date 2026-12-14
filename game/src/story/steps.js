@@ -429,7 +429,10 @@ Object.assign(RM.StoryScene.prototype, {
   {
     const St = RM.STORY.steps;
 
-    for (let c = 0; c < RM.SERIES * RM.PER_SERIES; c++)
+    // 9 rangements, ou moins si le chapitre le demande (chapterDef.chests)
+    const count = this.chapterDef.chests || RM.SERIES * RM.PER_SERIES;
+
+    for (let c = 0; c < count; c++)
     {
       const ln = this.recipe[c % RM.SERIES][Math.floor(c / RM.SERIES) % 3];
 

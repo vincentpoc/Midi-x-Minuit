@@ -1,0 +1,73 @@
+{
+  "name": "Chat-senbon",
+  "potion": "potion sans parfum",
+  "look": { "sprite": "chatsenbon", "scale": 3, "footY": 1, "game": "rough", "midiDrinks": false, "mini": "chase", "healed": "chatsenbon", "failed": "chatsenbon_failed",
+    "states": { "failed": {"key": "chatsenbon_failed"}, "mid": {"key": "chatsenbon_mid"}, "healed": {"key": "chatsenbon"} } },
+  "arrive": [
+    { "who": "client", "text": "Bonjour. Excusez-moi pour l'odeur." },
+    { "who": "minuit", "text": "Quelle odeur ? Oh… Ça sent la pluie sur les livres. J'adore !" },
+    { "who": "midi", "text": "N'importe quoi. Ça sent le dessus d'un gâteau. Tout chaud.", "emotes": {"minuit": "🤔"} },
+    { "who": "client", "text": "C'est mon problème. Chacun sent son souvenir préféré. Ce matin, un escargot m'a dit que je sentais « mardi »." },
+    { "who": "client", "text": "Tout le monde me suit. Je voudrais juste sentir… moi." }
+  ],
+  "ausculte": {
+    "intro": [
+      { "who": "minuit", "text": "Ne bouge pas, je vais t'examiner." },
+      { "who": "midi", "text": "Je peux le lécher ? Juste pour voir si ça goûte le gâteau aussi.", "emotes": {"client": "😰", "minuit": "😒"} }
+    ],
+    "start": { "who": "minuit", "text": "Midi, NON ! Vite, éloigne Chat-senbon de Midi !" },
+    "hint": "Glisse Chat-senbon loin de Midi !",
+    "tapHint": "Tape vite sur Midi !",
+    "caught": { "who": "minuit", "text": "Il le lèche ! Tape sur Midi !" },
+    "released": { "who": "midi", "text": "[bd]BEURK ![/bd] Ça goûte le chat." },
+    "lick": "Miam… Un gâteau géant…",
+    "trial": "Essaie : glisse Chat-senbon avec ton doigt !",
+    "trialDone": "Bravo, comme ça !",
+    "go": { "who": "minuit", "text": "Attention, il accélère !" },
+    "stop": [
+      { "who": "minuit", "text": "Ça suffit, Midi ! Va t'asseoir." },
+      { "who": "midi", "text": "Il faudrait…" },
+      { "who": "midi", "text": "[bd]LE METTRE EN BOUTEILLE ![/bd]" }
+    ],
+    "done": [
+      { "who": "minuit", "text": "Hmm… C'est une parfumite aiguë. Il te faut une {potion} !" },
+      { "who": "client", "text": "Elle sentira quoi ?" },
+      { "who": "midi", "text": "Le gâteau, j'espère." }
+    ]
+  },
+  "gag": [
+    { "who": "midi", "text": "Minuit, il y a un escargot à la porte. Et un pigeon. Et une mouffette." },
+    { "who": "minuit", "text": "Ils le suivent tous ! Ferme la porte !", "emotes": {"client": "😔"} },
+    { "who": "client", "text": "Désolé. La mouffette dit que je sens « son anniversaire »." }
+  ],
+  "tendresse": [
+    { "who": "client", "text": "Vous savez… Je n'ai jamais senti ma propre odeur." },
+    { "who": "minuit", "text": "Tu sens le chat qui a fait du chemin pour venir. C'est une bonne odeur.", "emotes": {"client": "🥹"} }
+  ],
+  "success": [
+    { "who": "client", "text": "Oh ! Je sens quelque chose ! Ça sent… ça sent…" },
+    { "who": "minuit", "text": "Attention ! Son parfum s'échappe d'un coup, et Midi a encore faim !" },
+    { "who": "midi", "text": "Un TOUT petit coup de langue…" }
+  ],
+  "finalGame": {
+    "intro": [
+      { "who": "minuit", "text": "S'il le lèche maintenant, le parfum va se mélanger à ses souvenirs ! Éloigne-le !" }
+    ],
+    "hint": "Glisse Chat-senbon loin de Midi !",
+    "win": [
+      { "who": "client", "text": "Ça y est… Je sens quelque chose. Ça sent votre boutique." },
+      { "who": "client", "text": "Ça sent la maison." },
+      { "who": "midi", "text": "Et moi, je ne sens plus le gâteau. C'est triste. Mais c'est bien pour toi." }
+    ],
+    "lose": [
+      { "who": "minuit", "text": "Oh non. Maintenant, tout le monde sent… le souvenir le plus gênant de Midi." },
+      { "who": "client", "text": "Ça sent… un bain ? Avec un canard en plastique ?" },
+      { "who": "midi", "text": "[bd]ON NE PARLE PAS DE MONSIEUR COIN-COIN ![/bd]" }
+    ]
+  },
+  "fail": [
+    { "who": "minuit", "text": "Chat-senbon ? Tu es où ? Je ne te vois plus !" },
+    { "who": "client", "text": "Je suis là. Je crois. Il ne reste que mon odeur." },
+    { "who": "midi", "text": "Un gâteau invisible… Le pire cauchemar." }
+  ]
+}

@@ -8,6 +8,8 @@
 //  opts.key : le dessin du chat ('longchat' ou 'chatcordeon' pour la fin ratée)
 //  opts.lines : répliques (client.ausculte, ou la fin ratée)
 //  opts.demo : false = pas de main fantôme (la fin ratée)
+//  opts.frames (nombre) : la planche est une série d'objets, on en tire un au hasard à chaque lancer
+//  opts.backdrop { key, scale } : un personnage dessiné derrière l'objet
 //  opts.notes : true = des notes de musique à chaque rebond (Chat-cordéon)
 //  opts.run : true = le jeu de fin : Chat-cordéon s'enfuit en courant, vite et d'un bout à l'autre
 //    du cadre ; il faut l'attraper, l'étirer et le lancer opts.launches fois (5) avant la fin du temps
@@ -52,6 +54,14 @@ RM.SlingAct = class
     this.anchor = { x: A.x + A.w / 2, y: A.y + A.h * 0.56 };
     this.elastic = this.key === 'longchat'; // Chat-cordéon ne s'étire pas : on le tire tout entier
     this.rest = this.elastic ? 7 : 0; // la pose roulée en boule
+
+    // opts.backdrop { key, scale } : un personnage derrière (chapitre 5 : on tire les objets de son oreille)
+    if (opts.backdrop)
+    {
+      this.root.add(
+        s.add.image(this.anchor.x - 120, this.anchor.y + 40, opts.backdrop.key).setOrigin(0.5, 1).setScale(opts.backdrop.scale).setAlpha(0.9),
+      );
+    }
 
     this.hint = RM.text(s, A.x + A.w / 2, A.y + 50, this.L.hint || '', 30, '#6b4f7f', {
       wordWrap: { width: A.w - 60 },
@@ -160,6 +170,17 @@ RM.SlingAct = class
   // Une pose de la planche de Long-chat (Chat-cordéon n'a qu'un seul dessin)
   pose(f)
   {
+    // opts.frames : des objets au hasard (planche junk), pas des poses
+    if (this.o.frames)
+    {
+      if (f === this.rest)
+      {
+        this.cat.setFrame(Math.floor(Math.random() * this.o.frames));
+      }
+
+      return;
+    }
+
     if (this.cat.texture.frameTotal > 2)
     {
       this.cat.setFrame(f);

@@ -521,9 +521,12 @@ RM.TitleScene = class extends Phaser.Scene
   }
 
   // choix d'un chapitre à rejouer seul, ou d'une activité précise (raccourcis)
-  chapterMenu()
+  // 3 chapitres par page (page = 0, 1, 2) ; les flèches changent de page
+  chapterMenu(page = 0)
   {
     const W = RM.W;
+    const PER = 3,
+      pages = Math.ceil(RM.GROUPS.length / PER);
     const c = this.add.container(0, 0).setDepth(20);
 
     c.add(this.add.rectangle(W / 2, RM.H / 2, W, RM.H, 0x000000, 0.6).setInteractive());
@@ -547,9 +550,36 @@ RM.TitleScene = class extends Phaser.Scene
       this.scene.start('Story', { chapter, session: false, startAt });
     };
 
+    // les flèches de page
+    [
+      [-1, 70, '◀'],
+      [1, W - 70, '▶'],
+    ].forEach(([d, x, label]) =>
+    {
+      const to = page + d;
+
+      if (to < 0 || to >= pages)
+      {
+        return;
+      }
+
+      c.add(
+        RM.button(this, x, 165, 76, 70, label, () =>
+        {
+          c.destroy();
+          this.chapterMenu(to);
+        }, { size: 34, color: 0x8a7a9a, dark: 0x5a4a6a }),
+      );
+    });
+
     RM.GROUPS.forEach((g, i) =>
     {
-      const y = 250 + i * 290;
+      if (Math.floor(i / PER) !== page)
+      {
+        return;
+      }
+
+      const y = 250 + (i % PER) * 290;
 
       c.add(
         RM.button(

@@ -86,13 +86,13 @@ RM.CHAPTER_PLAN = [
 ];
 
 // Nombre de chapitres déjà écrits
-RM.PLAYABLE_CHAPTERS = 3;
+RM.PLAYABLE_CHAPTERS = 7;
 
 // Le fichier de chaque chapitre (src/chapters/) s'inscrit ici
 RM.CHAPTERS = [];
 
 // Les fichiers de dialogues des clients (assets/data/clients/<nom>.json)
-RM.CLIENT_FILES = ['chatboite', 'chatcacahuete', 'longchat'];
+RM.CLIENT_FILES = ['chatboite', 'chatcacahuete', 'longchat', 'chatvapas', 'chatrivari', 'chatsenbon', 'groschat'];
 
 RM.GROUPS = RM.CHAPTER_PLAN.slice(0, RM.PLAYABLE_CHAPTERS).map((c, i) =>
   Object.assign({ id: i, name: `Chapitre ${i + 1}` }, c),

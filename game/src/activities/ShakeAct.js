@@ -3,6 +3,7 @@
 //    Gauche-droite × 4, puis haut-bas × 4 (boîte la tête en bas, 180°),
 //    puis 4 taps, toujours la tête en bas (la boîte grossit et rétrécit).
 //    lines = client.ausculte (tickle, aaah, upDown, tap, faster)
+//    opts.hints : les 3 consignes, pour un autre client (chapitres 4 et 7)
 //    opts.timeLimit (ms) : chrono caché, à partir du premier geste. À la moitié du temps,
 //    Midi crie « Plus vite ! ». done({ fast }) dit si les 3 gestes sont finis à temps.
 //  Les hooks viennent de StoryScene (voir hooks() dans StoryScene.js).
@@ -27,6 +28,9 @@ RM.ShakeAct = class
     this.travel = 0;
     this.finished = false;
     this.timeLimit = opts.timeLimit || 0;
+
+    // les consignes des 3 gestes (un autre client que Chat-boîte donne les siennes : opts.hints)
+    this.H = opts.hints || ['Secoue la boîte de gauche à droite !', 'Secoue la boîte de haut en bas !', 'Tape sur la boîte !'];
     this.startTime = 0;
 
     const s = scene,
@@ -37,7 +41,7 @@ RM.ShakeAct = class
       s,
       A.x + A.w / 2,
       A.y + 50,
-      'Secoue la boîte de gauche à droite !',
+      this.H[0],
       32,
       '#6b4f7f',
     );
@@ -222,7 +226,7 @@ RM.ShakeAct = class
       {
         this.phase = 'ud';
         this.hooks.say(this.L.upDown.who, this.L.upDown.text);
-        this.hint.setText('Secoue la boîte de haut en bas !');
+        this.hint.setText(this.H[1]);
 
         s.tweens.add({
           targets: this.box,
@@ -238,7 +242,7 @@ RM.ShakeAct = class
       {
         this.phase = 'tap';
         this.hooks.say(this.L.tap.who, this.L.tap.text);
-        this.hint.setText('Tape sur la boîte !');
+        this.hint.setText(this.H[2]);
 
         // Chat-boîte reste la tête en bas pendant les taps
         s.tweens.add({
@@ -267,11 +271,14 @@ RM.ShakeAct = class
     const s = this.scene;
 
     s.tweens.killTweensOf(this.box);
-    this.box.setScale(9);
+    // il grossit et rétrécit à chaque tap (à partir de sa taille : 9 pour Chat-boîte)
+    const bs = this.client.look.scale * 1.8;
+
+    this.box.setScale(bs);
 
     s.tweens.add({
       targets: this.box,
-      scale: 11.5,
+      scale: bs * 1.28,
       duration: 110,
       yoyo: true,
       ease: 'Quad.easeOut',

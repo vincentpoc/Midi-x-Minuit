@@ -128,6 +128,15 @@ RM.BootScene = class extends Phaser.Scene
       ['longchat_liquid', 'chars/longchat_liquid.png'], // loongchat_liquid.png (potion ratée : il fond)
     ].forEach(([k, f]) => this.load.image(k, `assets/${f}`));
 
+    // Chapitres 4 à 7 (rough) : chats provisoires de Assets/sprites/cat, agrandis en 64 px,
+    // et leurs variantes fabriquées par filtre (voir chapitres_rough.js)
+    [
+      'chatvapas', 'chatvapas_mid', 'chatvapas_healed', 'chatvapas_failed', 'chatvapas_burned',
+      'chatrivari', 'chatrivari_failed', 'chatrivari_burned',
+      'chatsenbon', 'chatsenbon_mid', 'chatsenbon_failed', 'chatsenbon_burned',
+      'groschat', 'groschat_burned',
+    ].forEach((k) => this.load.image(k, `assets/chars/${k}.png`));
+
     // Tous les dialogues du mode histoire (modifiables à la main) : common.json et un fichier par client.
     // Chargés en texte : on les lit nous-mêmes pour pouvoir dire où est l'erreur (voir RM.readStory).
     this.load.text('story_common', 'assets/data/common.json');
@@ -546,6 +555,25 @@ RM.checkStory = (S) =>
     const c = S.clients[id];
 
     // le mini-jeu du client (look.game) décide quelles répliques il lui faut
+    // chapitres rough : le strict nécessaire (le mini-jeu a ses propres répliques)
+    if (c.look && c.look.game === 'rough')
+    {
+      need(c, `clients/${id}.json : `, [
+        'name', 'potion', 'arrive', 'success', 'fail',
+        'look.sprite', 'look.scale', 'look.footY', 'look.mini', 'look.healed', 'look.failed',
+        'ausculte.intro', 'ausculte.start', 'ausculte.stop', 'ausculte.done',
+        'finalGame.intro', 'finalGame.win', 'finalGame.lose',
+      ].concat(
+        {
+          shake: ['ausculte.hints', 'ausculte.tickle', 'ausculte.aaah', 'ausculte.upDown', 'ausculte.tap', 'ausculte.faster'],
+          chase: ['ausculte.hint', 'ausculte.tapHint', 'ausculte.caught', 'ausculte.released', 'ausculte.trial', 'ausculte.trialDone', 'finalGame.hint'],
+          sling: ['ausculte.hint', 'ausculte.demo', 'ausculte.oups', 'ausculte.back', 'finalGame.hint', 'finalGame.oups', 'finalGame.back'],
+        }[c.look.mini] || [],
+      ));
+
+      return;
+    }
+
     const game = c.look && c.look.game;
     const chase = game === 'chase';
 
